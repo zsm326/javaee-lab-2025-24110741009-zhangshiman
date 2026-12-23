@@ -14,7 +14,8 @@ out/
 .project
 .settings/
 
-# 数据库本地凭据
+# 数据库本地凭据（不提交明文密码）
+src/main/resources/db.properties
 db.properties
 *.local
 .env
